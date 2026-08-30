@@ -1,12 +1,60 @@
 {
   "recentFiles": [
     {
-      "basename": "音频机制台保活｜权限管理｜性能优化 内存、卡顿、启动速度",
-      "path": "音频机制台保活｜权限管理｜性能优化 内存、卡顿、启动速度.md"
-    },
-    {
       "basename": "Mole命令",
       "path": "日常使用/Mole命令.md"
+    },
+    {
+      "basename": "13.3  自定义 View绘制完后刷新数据",
+      "path": "code知识库/13.3  自定义 View绘制完后刷新数据.md"
+    },
+    {
+      "basename": "13.4  自定义 View `onDraw()`、`onDrawForeground()` 和 `onDrawBackground()",
+      "path": "code知识库/13.4  自定义 View `onDraw()`、`onDrawForeground()` 和 `onDrawBackground().md"
+    },
+    {
+      "basename": "13.2 自定义 View 绘制表格",
+      "path": "code知识库/13.2 自定义 View 绘制表格.md"
+    },
+    {
+      "basename": "1.3.1  Service 蓝牙连接",
+      "path": "code知识库/1.3.1  Service 蓝牙连接.md"
+    },
+    {
+      "basename": "1.4 ContentProvider 原理",
+      "path": "code知识库/1.4 ContentProvider 原理.md"
+    },
+    {
+      "basename": "1.5  BroadcastReceiver 广播详解",
+      "path": "code知识库/1.5  BroadcastReceiver 广播详解.md"
+    },
+    {
+      "basename": "1.3.0 Service",
+      "path": "code知识库/1.3.0 Service.md"
+    },
+    {
+      "basename": "22.0 RxAndroidBle",
+      "path": "code知识库/22.0 RxAndroidBle.md"
+    },
+    {
+      "basename": "1.5.1 BroadcastReceiver",
+      "path": "code知识库/1.5.1 BroadcastReceiver.md"
+    },
+    {
+      "basename": "0  Kotlin  函数｜MVVM｜Jetpack｜协程｜Retrofit + OkHttp",
+      "path": "code知识库/0  Kotlin  函数｜MVVM｜Jetpack｜协程｜Retrofit + OkHttp.md"
+    },
+    {
+      "basename": "10.3  Perfetto性能分析+RecyclerView优化",
+      "path": "code知识库/10.3  Perfetto性能分析+RecyclerView优化.md"
+    },
+    {
+      "basename": "9.1  Retrofit注解",
+      "path": "code知识库/9.1  Retrofit注解.md"
+    },
+    {
+      "basename": "音频机制台保活｜权限管理｜性能优化 内存、卡顿、启动速度",
+      "path": "音频机制台保活｜权限管理｜性能优化 内存、卡顿、启动速度.md"
     },
     {
       "basename": "面试问题清单",
@@ -27,18 +75,6 @@
     {
       "basename": "13.0  自定义View 实现高性能图表",
       "path": "code知识库/13.0  自定义View 实现高性能图表.md"
-    },
-    {
-      "basename": "13.3  自定义 View绘制完后刷新数据",
-      "path": "code知识库/13.3  自定义 View绘制完后刷新数据.md"
-    },
-    {
-      "basename": "13.4  自定义 View `onDraw()`、`onDrawForeground()` 和 `onDrawBackground()",
-      "path": "code知识库/13.4  自定义 View `onDraw()`、`onDrawForeground()` 和 `onDrawBackground().md"
-    },
-    {
-      "basename": "10.3  Perfetto性能分析+RecyclerView优化",
-      "path": "code知识库/10.3  Perfetto性能分析+RecyclerView优化.md"
     },
     {
       "basename": "10.4  LeakCanary检测和排查内存泄露，弱引用及GC回收机制",
@@ -163,42 +199,6 @@
     {
       "basename": "22.3 BLE 分包与合包",
       "path": "code知识库/22.3 BLE 分包与合包.md"
-    },
-    {
-      "basename": "22.2 BLE 自动分包 + 重组完整代码",
-      "path": "code知识库/22.2 BLE 自动分包 + 重组完整代码.md"
-    },
-    {
-      "basename": "22.1 BLE 分包",
-      "path": "code知识库/22.1 BLE 分包.md"
-    },
-    {
-      "basename": "A 网络通信｜应用架构｜handler和线程池",
-      "path": "A 网络通信｜应用架构｜handler和线程池.md"
-    },
-    {
-      "basename": "Android 开发高级岗位",
-      "path": "Android 开发高级岗位.md"
-    },
-    {
-      "basename": "Hybrid 混合开发、WebView 原理、JSBridge 通信机制",
-      "path": "Hybrid 混合开发、WebView 原理、JSBridge 通信机制.md"
-    },
-    {
-      "basename": "12.0 DataStore",
-      "path": "code知识库/12.0 DataStore.md"
-    },
-    {
-      "basename": "8.4 ViewModel 和 LiveData 在 MVVM 框架中的作用",
-      "path": "code知识库/8.4 ViewModel 和 LiveData 在 MVVM 框架中的作用.md"
-    },
-    {
-      "basename": "8.2 Socket 通信",
-      "path": "code知识库/8.2 Socket 通信.md"
-    },
-    {
-      "basename": "8.1.2  http请求优化和@POST请求限制",
-      "path": "code知识库/8.1.2  http请求优化和@POST请求限制.md"
     }
   ],
   "omittedPaths": [],
