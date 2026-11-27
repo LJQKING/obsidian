@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "0  Kotlin  函数｜MVVM｜Jetpack｜协程｜Retrofit + OkHttp",
+      "path": "code知识库/0  Kotlin  函数｜MVVM｜Jetpack｜协程｜Retrofit + OkHttp.md"
+    },
+    {
+      "basename": "0.2 git命令",
+      "path": "code知识库/0.2 git命令.md"
+    },
+    {
       "basename": "Mole命令",
       "path": "日常使用/Mole命令.md"
     },
@@ -39,10 +47,6 @@
     {
       "basename": "1.5.1 BroadcastReceiver",
       "path": "code知识库/1.5.1 BroadcastReceiver.md"
-    },
-    {
-      "basename": "0  Kotlin  函数｜MVVM｜Jetpack｜协程｜Retrofit + OkHttp",
-      "path": "code知识库/0  Kotlin  函数｜MVVM｜Jetpack｜协程｜Retrofit + OkHttp.md"
     },
     {
       "basename": "10.3  Perfetto性能分析+RecyclerView优化",
@@ -195,10 +199,6 @@
     {
       "basename": "24.3.1 LiveData vs Flow 深度对比",
       "path": "code知识库/24.3.1 LiveData vs Flow 深度对比.md"
-    },
-    {
-      "basename": "22.3 BLE 分包与合包",
-      "path": "code知识库/22.3 BLE 分包与合包.md"
     }
   ],
   "omittedPaths": [],

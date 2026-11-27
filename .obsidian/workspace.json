@@ -133,9 +133,9 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "日常使用/Mole命令.md",
-                "mode": "source",
-                "source": false,
+                "file": "code知识库/0  Kotlin  函数｜MVVM｜Jetpack｜协程｜Retrofit + OkHttp.md",
+                "mode": "preview",
+                "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
@@ -148,7 +148,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Mole命令"
+              "title": "0  Kotlin  函数｜MVVM｜Jetpack｜协程｜Retrofit + OkHttp"
             }
           }
         ],
@@ -299,7 +299,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "日常使用/Mole命令.md",
+                "file": "code知识库/0  Kotlin  函数｜MVVM｜Jetpack｜协程｜Retrofit + OkHttp.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -326,6 +326,8 @@
   },
   "active": "70c44213629cb469",
   "lastOpenFiles": [
+    "code知识库/0.2 git命令.md",
+    "日常使用/Mole命令.md",
     "code知识库/13.3  自定义 View绘制完后刷新数据.md",
     "code知识库/13.4  自定义 View `onDraw()`、`onDrawForeground()` 和 `onDrawBackground().md",
     "code知识库/13.2 自定义 View 绘制表格.md",
@@ -339,7 +341,6 @@
     "code知识库/10.3  Perfetto性能分析+RecyclerView优化.md",
     "code知识库/9.1  Retrofit注解.md",
     "音频机制台保活｜权限管理｜性能优化 内存、卡顿、启动速度.md",
-    "日常使用/Mole命令.md",
     "面试问题清单.md",
     "code知识库/24.4.1 Flow、StateFlow 和 SharedFlow 的核心原理.md",
     "座舱语音.md",
@@ -351,7 +352,6 @@
     "code知识库/33.1  Dagger2 vs Hilt 深度对比.md",
     "code知识库/7.2  MVI 框架的实现原理及与 MVVM 的对比.md",
     "code知识库/7.1 MVVM 生命周期（Model-View-ViewModel Lifecycle）.md",
-    "MVVM｜MVI｜LiveData｜Flow ｜ StateFlow｜字符串拼接.md",
     "图片/looper_loop_flowchart 1.png",
     "图片/handler_full_stack_layers.png",
     "图片/handler_architecture_overview.png",
